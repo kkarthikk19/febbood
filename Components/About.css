@@ -1,0 +1,94 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+/* Main container */
+.about-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Background layers */
+.about-container::before,
+.about-container::after,
+.about-bg-3 {
+  content: '';
+  position: absolute;
+  inset: 0;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0;
+  animation: fadeSlide 12s infinite;
+}
+
+/* Image 1 */
+.about-container::before {
+  background-image: url('https://media.istockphoto.com/id/1757606871/photo/black-businessman-donating-blood-for-people-in-need-in-bright-hospital-female-nurse-with.jpg?s=612x612&w=0&k=20&c=w3PAMMJqOivqa0Z_v21eSIg6MnJD-k-iFeLEwMbKuCE=');
+  animation-delay: 0s;
+}
+
+/* Image 2 */
+.about-container::after {
+  background-image: url('https://media.istockphoto.com/id/1399755086/photo/young-woman-giving-blood-closeup.jpg?s=612x612&w=0&k=20&c=n_GVkk4YQMKwadYla8ZuXQafC7za-XSelTBUNhDUhQo=');
+  animation-delay: 5s;
+}
+
+/* Image 3 */
+.about-bg-3 {
+  background-image: url('https://media.istockphoto.com/id/627356286/photo/general-practitioner-doing-blood-test.jpg?s=612x612&w=0&k=20&c=Zzz_k6JuoDvpmBCKZ_pBzw81yd3awM4hIr6Bf7Zoxig=');
+  animation-delay: 10s;
+}
+
+/* Smooth fade animation */
+@keyframes fadeSlide {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  30% { opacity: 1; }
+  40% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* Text box */
+.about-box {
+  position: relative;
+  z-index: 2;
+
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+
+  padding: 40px 50px;
+  max-width: 850px;
+  border-radius: 15px;
+
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* Headings */
+.about-box h2 {
+  color: #ffcccc;
+  margin-bottom: 15px;
+}
+
+/* Paragraph */
+.about-box p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}

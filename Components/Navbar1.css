@@ -1,0 +1,57 @@
+/* Wrapper stays same */
+.navbar-wrapper {
+  position: absolute;
+  top: 3cm;
+  left: 0;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+}
+
+/* Navbar */
+.navbar {
+  width: calc(80% - 12cm);   /* 🔻 length reduced by ~20% */
+  height: 48px;              /* 🔻 thickness reduced ~15% */
+
+  background-color: rgba(0, 0, 0, 0); /* 🔥 transparent red */
+  backdrop-filter: blur(6px);                /* smooth glass effect */
+
+  border-radius: 26px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 20px;
+}
+
+
+/* Buttons container (UNCHANGED) */
+.navbar-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+/* Buttons (UNCHANGED) */
+.nav-btn {
+  background-color: white;
+  color: #e62f2fff;
+  border: none;
+
+  padding: 7px 18px;
+  border-radius: 20px;
+
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background-color: #f9caca;
+}
+
+

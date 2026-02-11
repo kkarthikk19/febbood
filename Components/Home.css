@@ -1,0 +1,54 @@
+.home-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+
+  /* ✅ BACKGROUND IMAGE (THIS WAS MISSING) */
+  background-image: url('https://t4.ftcdn.net/jpg/02/21/47/99/360_F_221479946_2yUmWRmVPBka6d4zcXbBhJbRra8WcpQV.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Center text box */
+.home-overlay {
+  background-color: rgba(0, 0, 0, 0.45);
+  padding: 40px 60px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.home-overlay h1 {
+  color: white;
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.home-overlay p {
+  color: #f1f1f1;
+  font-size: 18px;
+}
+
+/* Top-right logo */
+.home-logo {
+  position: absolute;
+  top: 1.5cm;
+  right: 1.5cm;
+  width: 4cm;
+  height: 4cm;
+ filter: brightness(0) saturate(100%)
+          invert(24%) sepia(96%)
+          saturate(7492%) hue-rotate(356deg)
+          brightness(95%) contrast(110%);
+}
+
+.home-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}

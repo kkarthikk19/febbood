@@ -1,0 +1,158 @@
+/* Full page light red background */
+.page {
+  width: 100vw;
+  min-height: 100vh;
+  background-color: #ffe6e6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/* Text above navbar */
+.admin-title {
+  margin-top: 30px;
+  font-size: 28px;
+}
+
+.admin-subtitle {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* Navbar */
+.admin-navbar {
+  margin-top: 3cm;          /* 👈 EXACT requirement */
+  width: 70%;
+  height: 55px;             /* same thickness as login */
+  background-color: #e62f2f;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  position: relative;
+}
+
+/* Admin Panel text */
+.nav-title {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Menu button */
+.menu-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* Dropdown */
+.dropdown {
+  position: absolute;
+  top: 65px;
+  right: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px #e62f2f;
+}
+
+.dropdown button {
+  padding: 10px 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-weight: bold;
+  color: #e62f2f;
+}
+
+.dropdown button:hover {
+  background-color: #ffe6e6;
+}
+
+
+.welcome-text {
+  margin-top: 20px;
+  padding-left: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Donor motivational message */
+.donor-message-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.donor-message-box {
+  max-width: 750px;
+  background: white; /* black transparent */
+  color: #e62f2f;
+  padding: 25px 30px;
+  border-radius: 12px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.donor-message-box {
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.donor-table-container {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.donor-table-heading {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.donor-table {
+  border-collapse: collapse;
+  width: 90%;
+  max-width: 1100px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.donor-table th {
+  background-color: #e62f2f;
+  color: white;
+  padding: 12px;
+  text-align: center;
+}
+
+.donor-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.donor-table tr:hover {
+  background-color: #f5f5f5;
+}

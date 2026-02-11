@@ -1,0 +1,91 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full screen background */
+.login-container {
+  width: 100vw;
+  height: 100vh;
+
+  background-image: url('https://t3.ftcdn.net/jpg/00/67/70/40/360_F_67704008_fxdmJ8wDOqDYts9P3tzdbxqZf8NfWT21.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form (NO black box) */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Heading */
+.login-form h2 {
+  color: black;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+.login-input {
+  width: 280px;
+  padding: 12px 15px;
+
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  outline: none;
+
+  font-size: 16px;
+}
+
+/* Password field with eye */
+.password-wrapper {
+  position: relative;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+/* Buttons */
+.login-btn,
+.signup-btn {
+  width: 280px;
+  padding: 12px;
+
+  background-color: #e62f2fff;
+  color: white;
+
+  border: none;
+  border-radius: 30px;
+
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: transform 0.2s ease;
+}
+
+.login-btn:hover,
+.signup-btn:hover {
+  transform: scale(1.03);
+}
+
+/* Text */
+.signup-text {
+  color: black;
+  margin-top: 10px;
+}
